@@ -1,0 +1,45 @@
+KANAN KAUR
+B.Tech – Artificial Intelligence & Machine Learning
+KR Mangalam University | 2026–2030
+
+GitHub: https://github.com/kanankaur21
+LinkedIn: https://www.linkedin.com/in/kanan-kaur-842544431/
+
+CAREER OBJECTIVE
+First-year B.Tech AI/ML student interested in programming,
+software development, and emerging technologies. Eager to
+strengthen technical skills through practical projects and
+continuous learning.
+
+EDUCATION
+B.Tech – Artificial Intelligence & Machine Learning
+KR Mangalam University
+2026–2030 | First Year
+
+TECHNICAL SKILLS
+- Python – Intermediate
+- HTML and CSS – Basics
+- Bash Scripting – Basics
+- Linux Commands
+- Git and GitHub
+- REST API Interaction
+- JSON and jq
+- Markdown Documentation
+
+PROJECTS
+Beginner Developer Ecosystem Portfolio
+- Created a GitHub portfolio demonstrating Linux commands
+  and system documentation.
+- Developed shell scripts for system information and backups.
+- Retrieved GitHub and JSONPlaceholder data using REST APIs.
+- Used curl and jq to process JSON responses.
+- GitHub: https://github.com/kanankaur21/DeveloperPortfolio
+
+TOOLS
+Ubuntu Linux, Git, GitHub, VS Code, Terminal, curl, jq
+
+LEARNING GOALS
+- Strengthen Python and problem-solving skills.
+- Learn Data Structures and Algorithms.
+- Explore Artificial Intelligence and Machine Learning.
+- Build practical software development projects.
